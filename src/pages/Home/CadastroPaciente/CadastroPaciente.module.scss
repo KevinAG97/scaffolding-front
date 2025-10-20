@@ -1,0 +1,39 @@
+.conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 50%;
+  margin-top: 30px;
+}
+.container_inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.results {
+  height: 25px;
+
+  p {
+    margin-bottom: 0;
+  }
+
+  .error {
+    color: red;
+  }
+
+  .success {
+    color: green;
+  }
+}
+
+.titulo {
+  display: flex;
+  justify-content: center;
+}
+
+.container_btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}

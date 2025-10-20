@@ -1,0 +1,18 @@
+.MuiOutlinedInput-root {
+  border-color: #a4785c !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: #a4785c !important;
+  border-width: 2px !important;
+}
+
+.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #a4785c !important;
+  border-width: 3px !important;
+}
+
+.MuiInputLabel-outlined {
+  color: #a4785c !important;
+  font-weight: bold !important;
+}

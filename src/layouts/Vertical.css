@@ -1,0 +1,25 @@
+.content {
+    width: 100%;
+    height: 100vh;
+    margin-left: 120px;
+}
+
+.container{
+    /* display: flex; */
+}
+
+.content-page-colapsed {
+    transition: 350ms;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.content-page {
+    margin-left: 100px;
+    transition: 350ms;
+    margin-right: 60px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}

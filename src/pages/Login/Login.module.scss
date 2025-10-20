@@ -1,0 +1,77 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  color: brown;
+  display: flex;
+  background-image: url("../../assets/img/background.jpeg"); /* URL da imagem de fundo */
+  background-size: cover; /* Faz a imagem cobrir todo o contêiner */
+  background-position: bottom; /* Centraliza a imagem no contêiner */
+  background-repeat: no-repeat; /* Evita repetir a imagem */
+
+  .content {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    .boxLogo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      img {
+      }
+    }
+
+    .boxInputs {
+      background-color: #bdaaa1;
+      border-radius: 20px;
+      width: 30%;
+      padding-top: 60px;
+      padding-bottom: 60px;
+      margin-top: 20px;
+
+      .boxInputsInside {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+
+        .boxInputsContent {
+          align-items: center;
+          display: flex;
+          gap: 10px;
+
+          .icon {
+            width: 30px;
+            height: 30px;
+            color: #a4785c;
+          }
+        }
+
+        .error_text {
+          height: 20px;
+
+          p {
+            color: red;
+            margin-bottom: 0;
+          }
+        }
+
+        .Button {
+          color: white;
+          background-color: #a4785c;
+        }
+
+        /* Increase the specificity */
+        .Button:disabled {
+          color: white;
+        }
+      }
+    }
+  }
+}
